@@ -1,0 +1,6 @@
+{
+  "appId": "com.animals.journey",
+  "appName": "رحلة عبر بيئات الحيوانات",
+  "webDir": "www",
+  "android": { "backgroundColor": "#FFFCEE" }
+}
